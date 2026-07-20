@@ -2,7 +2,7 @@
 
 Site do estudo de marketing e identidade visual da Ormora.
 
-Domínio oficial da marca: [ormora.com.br](https://ormora.com.br)
+Domínio oficial da marca: [ormora](http://ormora.com.br/)
 
 URL canônica configurada no projeto: `https://ormora.com.br`
 
