@@ -84,22 +84,58 @@ const products: Product[] = [
       "Placa Traço personalizada com relevo e acabamento fosco em composição editorial.",
   },
   {
-    name: "Bandeja Plano",
+    name: "Separador Prisma",
     category: "Essenciais",
     description:
-      "Bandeja de apoio para organizar objetos de uso diário com desenho plano, presença arquitetônica e acabamento fosco.",
+      "Conjunto de separadores para livros, arquivos ou prateleiras, com presença limpa e estrutural.",
     applications: [
-      "chaves",
-      "óculos",
-      "joias",
-      "mesa lateral",
-      "aparador",
-      "composição de entrada",
+      "livros",
+      "arquivos",
+      "prateleiras",
+      "estrutura firme",
+      "uso versátil",
+      "presença discreta",
     ],
-    price: "R$ 89",
+    price: "R$ 89 o par",
     image: "/images/catalogo/03-bandeja-plano.png",
     imageAlt:
-      "Bandeja Plano da Ormora com objetos de rotina em composição de interiores.",
+      "Separador Prisma da Ormora apoiando livros em composição editorial.",
+  },
+  {
+    name: "Bandeja Plano",
+    category: "Casa",
+    description:
+      "Bandeja para entrada, mesa ou apoio diário, com divisões discretas para organizar objetos de rotina.",
+    applications: [
+      "entrada",
+      "mesa",
+      "apoio diário",
+      "carteira",
+      "chaves",
+      "divisões discretas",
+    ],
+    price: "R$ 109",
+    image: "/images/catalogo/06-bandeja-plano.png",
+    imageAlt:
+      "Bandeja Plano da Ormora com carteira, chaves, caneta e divisões discretas.",
+  },
+  {
+    name: "Organizador Ninho",
+    category: "Essenciais",
+    description:
+      "Organizador modular para canetas, pequenos objetos e cabos, pensado para manter a mesa útil e organizada.",
+    applications: [
+      "canetas",
+      "cabos",
+      "clipes",
+      "mesa de trabalho",
+      "módulos úteis",
+      "acabamento fosco",
+    ],
+    price: "R$ 69",
+    image: "/images/catalogo/07-organizador.png",
+    imageAlt:
+      "Organizador Ninho da Ormora com canetas, cabos, clipes e módulos de mesa.",
   },
 ];
 

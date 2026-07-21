@@ -3,3 +3,5 @@ public/images/catalogo/02-organizador-ninho.png: PNG image data, 1122 x 1402, 8-
 public/images/catalogo/03-bandeja-plano.png:     PNG image data, 1122 x 1402, 8-bit/color RGB, non-interlaced
 public/images/catalogo/04-vaso-camada.png:       PNG image data, 1122 x 1402, 8-bit/color RGB, non-interlaced
 public/images/catalogo/05-placa-traco.png:       PNG image data, 1122 x 1402, 8-bit/color RGB, non-interlaced
+public/images/catalogo/06-bandeja-plano.png:     PNG image data, 1122 x 1402, 8-bit/color RGB, non-interlaced
+public/images/catalogo/07-organizador.png:       PNG image data, 1122 x 1402, 8-bit/color RGB, non-interlaced

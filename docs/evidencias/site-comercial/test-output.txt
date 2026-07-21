@@ -10,32 +10,32 @@ Running bounded vinext build...
 
   vinext build  (Vite 8.0.13)
 
-(node:628749) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(node:664022) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 [1/5] analyze client references...
-[2Ktransforming...(node:628749) ExperimentalWarning: glob is an experimental feature and might change at any time
+[2Ktransforming...(node:664022) ExperimentalWarning: glob is an experimental feature and might change at any time
 ✓ 134 modules transformed.
 rendering chunks...
-✓ built in 369ms
+✓ built in 372ms
 [2/5] analyze server references...
 [2Ktransforming...✓ 59 modules transformed.
 rendering chunks...
-✓ built in 62ms
+✓ built in 63ms
 [3/5] build rsc environment...
 [2Ktransforming...✓ 140 modules transformed.
 rendering chunks...
 computing gzip size...
-✓ built in 409ms
+✓ built in 452ms
 [4/5] build client environment...
 [2Ktransforming...✓ 66 modules transformed.
 rendering chunks...
 computing gzip size...
-✓ built in 188ms
+✓ built in 219ms
 [5/5] build ssr environment...
 [2Ktransforming...✓ 65 modules transformed.
 rendering chunks...
 computing gzip size...
-✓ built in 243ms
+✓ built in 260ms
 [0m
   Route (app)
   ┌ ? /    
@@ -54,7 +54,7 @@ TAP version 13
 # Subtest: renders development preview metadata
 ok 1 - renders development preview metadata
   ---
-  duration_ms: 113.708486
+  duration_ms: 109.943469
   ...
 1..1
 # tests 1
@@ -64,4 +64,4 @@ ok 1 - renders development preview metadata
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 165.152494
+# duration_ms 160.661834
