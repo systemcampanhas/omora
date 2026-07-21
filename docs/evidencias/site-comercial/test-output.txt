@@ -1,0 +1,67 @@
+
+> ormora-estudo@0.1.0 test
+> npm run build && node --test tests/rendered-html.test.mjs
+
+
+> ormora-estudo@0.1.0 build
+> bash scripts/build-verified.sh
+
+Running bounded vinext build...
+
+  vinext build  (Vite 8.0.13)
+
+(node:628749) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[1/5] analyze client references...
+[2Ktransforming...(node:628749) ExperimentalWarning: glob is an experimental feature and might change at any time
+✓ 134 modules transformed.
+rendering chunks...
+✓ built in 369ms
+[2/5] analyze server references...
+[2Ktransforming...✓ 59 modules transformed.
+rendering chunks...
+✓ built in 62ms
+[3/5] build rsc environment...
+[2Ktransforming...✓ 140 modules transformed.
+rendering chunks...
+computing gzip size...
+✓ built in 409ms
+[4/5] build client environment...
+[2Ktransforming...✓ 66 modules transformed.
+rendering chunks...
+computing gzip size...
+✓ built in 188ms
+[5/5] build ssr environment...
+[2Ktransforming...✓ 65 modules transformed.
+rendering chunks...
+computing gzip size...
+✓ built in 243ms
+[0m
+  Route (app)
+  ┌ ? /    
+  └ ? /site
+
+  ? Unknown
+
+  ? Some routes could not be classified. vinext currently uses static analysis
+    and cannot detect dynamic API usage (headers(), cookies(), etc.) at build time.
+    Automatic classification will be improved in a future release.
+
+  Build complete. Run `vinext start` to start the production server.
+
+Validated Sites artifact: ESM Worker default.fetch and hosting manifest are present.
+TAP version 13
+# Subtest: renders development preview metadata
+ok 1 - renders development preview metadata
+  ---
+  duration_ms: 113.708486
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 165.152494

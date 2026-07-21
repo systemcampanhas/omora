@@ -1,0 +1,48 @@
+
+> ormora-estudo@0.1.0 build
+> bash scripts/build-verified.sh
+
+Running bounded vinext build...
+
+  vinext build  (Vite 8.0.13)
+
+(node:628117) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[1/5] analyze client references...
+[2Ktransforming...(node:628117) ExperimentalWarning: glob is an experimental feature and might change at any time
+✓ 134 modules transformed.
+rendering chunks...
+✓ built in 469ms
+[2/5] analyze server references...
+[2Ktransforming...✓ 59 modules transformed.
+rendering chunks...
+✓ built in 92ms
+[3/5] build rsc environment...
+[2Ktransforming...✓ 140 modules transformed.
+rendering chunks...
+computing gzip size...
+✓ built in 549ms
+[4/5] build client environment...
+[2Ktransforming...✓ 66 modules transformed.
+rendering chunks...
+computing gzip size...
+✓ built in 247ms
+[5/5] build ssr environment...
+[2Ktransforming...✓ 65 modules transformed.
+rendering chunks...
+computing gzip size...
+✓ built in 300ms
+[0m
+  Route (app)
+  ┌ ? /    
+  └ ? /site
+
+  ? Unknown
+
+  ? Some routes could not be classified. vinext currently uses static analysis
+    and cannot detect dynamic API usage (headers(), cookies(), etc.) at build time.
+    Automatic classification will be improved in a future release.
+
+  Build complete. Run `vinext start` to start the production server.
+
+Validated Sites artifact: ESM Worker default.fetch and hosting manifest are present.

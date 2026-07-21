@@ -1,0 +1,72 @@
+[
+  {
+    "file": "root-mobile-390x844.png",
+    "viewport": "390x844",
+    "path": "/",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "hasHorizontalOverflow": false,
+    "menuExpanded": null,
+    "logoSrc": null
+  },
+  {
+    "file": "root-desktop-1440x900.png",
+    "viewport": "1440x900",
+    "path": "/",
+    "scrollWidth": 1425,
+    "clientWidth": 1425,
+    "hasHorizontalOverflow": false,
+    "menuExpanded": null,
+    "logoSrc": null
+  },
+  {
+    "file": "site-mobile-390x844.png",
+    "viewport": "390x844",
+    "path": "/site",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "hasHorizontalOverflow": false,
+    "menuExpanded": "false",
+    "logoSrc": "/ormora-logo-approved.png"
+  },
+  {
+    "file": "site-desktop-1440x900.png",
+    "viewport": "1440x900",
+    "path": "/site",
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "hasHorizontalOverflow": false,
+    "menuExpanded": "false",
+    "logoSrc": "/ormora-logo-approved.png"
+  },
+  {
+    "file": "site-catalog-mobile-390x844.png",
+    "viewport": "390x844",
+    "path": "/site",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "hasHorizontalOverflow": false,
+    "menuExpanded": "false",
+    "logoSrc": "/ormora-logo-approved.png"
+  },
+  {
+    "file": "site-catalog-desktop-1440x900.png",
+    "viewport": "1440x900",
+    "path": "/site",
+    "scrollWidth": 1425,
+    "clientWidth": 1425,
+    "hasHorizontalOverflow": false,
+    "menuExpanded": "false",
+    "logoSrc": "/ormora-logo-approved.png"
+  },
+  {
+    "file": "site-menu-mobile-open-390x844.png",
+    "viewport": "390x844",
+    "path": "/site",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "hasHorizontalOverflow": false,
+    "menuExpanded": "true",
+    "logoSrc": "/ormora-logo-approved.png"
+  }
+]

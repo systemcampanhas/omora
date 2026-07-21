@@ -1,0 +1,5 @@
+GET / -> 200
+GET /site -> 200
+GET /site/ -> 308 http://127.0.0.1:3000/site
+GET /site/ follow -> content ok
+logo -> approved asset ok
